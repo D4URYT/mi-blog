@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Proyecto Basico Con Node.js y Express
 
 Este proyecto muestra como conectar:
@@ -36,3 +37,7 @@ proyect/
 4. Cuando haces clic en el boton, `fetch("/api/message")` envia una peticion al servidor
 5. Express responde con JSON
 6. El frontend lee ese JSON y lo muestra en pantalla
+=======
+# mi-blog
+mi blog
+>>>>>>> 9188511a173dffd4cee9e5070eb3b80d841cb054
